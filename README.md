@@ -1,6 +1,13 @@
 # RE — Student Well-Being ML Dashboard
 
-A full-stack, data-driven system for real-time analysis of student mental well-being using machine learning, explainable AI, and interactive visualization.
+A full-stack, data-driven system for real-time analysis of student mental well-being using machine learning, explainable AI, and interactive visualization.![Uploading Screenshot 2026-03-31 at 2.08.38 PM.png…]()
+
+
+#Screenshots :-<img width="1457" height="656" alt="dashboard" src="https://github.com/user-attachments/assets/a28e2485-c324-469e-840e-36680d982371" />
+<img width="1457" height="656" alt="Screenshot 2026-03-31 at 2 08 03 PM" src="https://github.com/user-attachments/assets/a7513e95-3757-42ed-b166-b1e6b2934b81" /><img width="1457" height="656" alt="Screenshot 2026-03-31 at 2 08 12 PM" src="https://github.com/user-attachments/assets/d755bd5b-f9a5-41d0-ac63-29e57d6a08e4" />
+
+<img width="1457" height="656" alt="Screenshot 2026-03-31 at 2 08 25 PM" src="https://github.com/user-attachments/assets/e6c5dc3d-55cf-4f05-af96-aebe3fa4bcbd" />
+
 
 ---
 
