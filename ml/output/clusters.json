@@ -1,0 +1,20 @@
+[
+  {
+    "cluster": 0,
+    "size": 67,
+    "avg_wellbeing": 3.25,
+    "label": "Moderate Group"
+  },
+  {
+    "cluster": 1,
+    "size": 25,
+    "avg_wellbeing": 4.36,
+    "label": "Healthy Group"
+  },
+  {
+    "cluster": 2,
+    "size": 11,
+    "avg_wellbeing": 2.91,
+    "label": "High Risk Group"
+  }
+]

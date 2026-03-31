@@ -1,0 +1,34 @@
+[
+  {
+    "feature": "Productivity",
+    "importance": 0.1725
+  },
+  {
+    "feature": "Time Management",
+    "importance": 0.1468
+  },
+  {
+    "feature": "Family Understanding",
+    "importance": 0.1367
+  },
+  {
+    "feature": "Family Comfort",
+    "importance": 0.1274
+  },
+  {
+    "feature": "Future Confidence",
+    "importance": 0.1239
+  },
+  {
+    "feature": "Career Clarity",
+    "importance": 0.1172
+  },
+  {
+    "feature": "Personal Values",
+    "importance": 0.0895
+  },
+  {
+    "feature": "Self Awareness",
+    "importance": 0.0859
+  }
+]

@@ -1,0 +1,74 @@
+/* ─────────────────────────────────────────────────────────────────
+   global.css
+   Base styles, CSS variables, typography, scrollbar, animations.
+   ───────────────────────────────────────────────────────────────── */
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@300;400&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:       #f4efe6;
+  --bg2:      #ece7dc;
+  --ink:      #18140f;
+  --ink2:     #4a4238;
+  --muted:    #9a9088;
+  --accent:   #bf4020;
+  --a2:       #2a6b45;
+  --a3:       #1e3f7a;
+  --card:     #fdfaf4;
+  --border:   #ddd5c0;
+  --shadow:   rgba(24, 20, 15, 0.07);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Syne', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ─────────────────────────────────────────────────── */
+::-webkit-scrollbar           { width: 5px; }
+::-webkit-scrollbar-track     { background: var(--bg2); }
+::-webkit-scrollbar-thumb     { background: var(--border); border-radius: 3px; }
+
+/* ── Animations ────────────────────────────────────────────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.fade-up {
+  animation: fadeUp 0.28s ease both;
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+  display: inline-block;
+}
+
+/* ── Recharts tooltip override ─────────────────────────────────── */
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background:   var(--card)   !important;
+  border:       1px solid var(--border) !important;
+  border-radius: 8px          !important;
+  font-family:  'Syne', sans-serif !important;
+  font-size:    12px           !important;
+}
